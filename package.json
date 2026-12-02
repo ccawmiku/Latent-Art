@@ -9,7 +9,7 @@
     "test": "vitest run",
     "test:watch": "vitest",
     "test:e2e": "playwright test",
-    "serve": "python server.py"
+    "serve": "python -m http.server 18088 --bind 127.0.0.1"
   },
   "devDependencies": {
     "@playwright/test": "^1.48.0",
